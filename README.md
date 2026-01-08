@@ -7,7 +7,7 @@ Projeto simples desenvolvido em Python para praticar lógica de programação, l
 - Listar tarefas
 - Remover tarefas
 
-## Tecnologias utilizadas
+## Tecnologia usada
 - Python
 
 ## Como executar
